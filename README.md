@@ -3,7 +3,7 @@
 Landing page do escritório de **Vitor Guimarães (OAB/ES 41.252)** e **Rafael Pazeto (OAB/ES 28.047)**.
 
 Site estático (HTML + CSS + JS, sem build), hospedado na Vercel.
-Paleta: verde-floresta profundo + creme + bronze. Logo: emblema em SVG — arco duplo com losango no ápice, monograma GP entrelaçado em serifada, filete com losango na base; o mesmo símbolo aparece no cabeçalho, no rodapé, como marca d'água no hero e no favicon.
+Paleta: verde-floresta profundo + creme + bronze. Logo: emblema em SVG desenhado à mão — arco-portal em bronze com losango no ápice e base dupla, monograma GP em traço único (o G é um arco com barra, o P é haste com bojo) e filete com losango na base; o mesmo símbolo aparece no cabeçalho, no rodapé, como marca d'água no hero e no favicon. Arquivos da marca em `assets/`: `logo-emblema.svg` (emblema sobre fundo verde) e `logo-horizontal.svg` (emblema + nome, para fundos claros). Cabeçalho sempre claro, sem mudança de cor ao rolar.
 
 ## Estrutura (curta)
 

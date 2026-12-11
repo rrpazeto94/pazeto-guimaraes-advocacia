@@ -5,12 +5,10 @@
   // E-mail de contato do escritório (trocar quando houver o oficial)
   var EMAIL_CONTATO = "contato@guimaraespazeto.adv.br";
 
-  // ---------- Header + barra de progresso ----------
-  var header = document.getElementById("header");
+  // ---------- Barra de progresso ----------
   var progress = document.getElementById("progress");
   function onScroll() {
     var y = window.scrollY || 0;
-    header.classList.toggle("scrolled", y > 24);
     var max = document.documentElement.scrollHeight - window.innerHeight;
     progress.style.width = (max > 0 ? (y / max) * 100 : 0) + "%";
     fillStepsLine();

@@ -21,7 +21,9 @@
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+section[id] { scroll-margin-top: 88px; }
+h1, h2, h3 { text-wrap: balance; }
 body {
   font-family: var(--font-body);
   color: var(--ink);
@@ -55,13 +57,10 @@ a { color: inherit; }
 .footer .brand-mark { width: 56px; height: 56px; }
 .footer .brand-mark svg { width: 47px; height: 47px; }
 
-/* ---------- Header ---------- */
+/* ---------- Header (sempre claro, não muda ao rolar) ---------- */
 .header {
   position: fixed; inset: 0 0 auto 0; z-index: 90;
-  transition: background 0.35s ease, box-shadow 0.35s ease, backdrop-filter 0.35s ease;
-}
-.header.scrolled {
-  background: rgba(246, 242, 233, 0.9);
+  background: rgba(246, 242, 233, 0.96);
   backdrop-filter: blur(14px);
   box-shadow: 0 1px 0 var(--line);
 }
@@ -302,7 +301,7 @@ a { color: inherit; }
 .form input, .form select, .form textarea {
   display: block; width: 100%; margin-top: 7px; padding: 13px 14px;
   border: 1px solid var(--line); border-radius: 12px; background: var(--paper);
-  font: 400 0.95rem var(--font-body); color: var(--ink); outline: none;
+  font: 400 1rem var(--font-body); color: var(--ink); outline: none;
   transition: border-color 0.25s ease, box-shadow 0.25s ease;
 }
 .form input:focus, .form select:focus, .form textarea:focus {
@@ -330,7 +329,8 @@ a { color: inherit; }
   .steps-line { display: none; }
   .contact-grid { grid-template-columns: 1fr; gap: 40px; }
 }
-@media (max-width: 640px) {
+/* Menu mobile a partir de 960px: em tablet o menu desktop já fica apertado */
+@media (max-width: 960px) {
   .nav {
     position: fixed; inset: 76px 0 auto 0; flex-direction: column; gap: 0;
     background: var(--paper); border-bottom: 1px solid var(--line);
@@ -341,9 +341,23 @@ a { color: inherit; }
   .nav a { padding: 14px 0; border-top: 1px solid var(--line); font-size: 1.05rem; }
   .menu-btn { display: flex; }
   .header-actions .btn { display: none; }
+}
+@media (max-width: 640px) {
   .hero { padding: 148px 0 92px; }
+  .hero-title { font-size: clamp(2.35rem, 11vw, 3rem); }
+  .hero-sub { font-size: 1.02rem; }
   .hero-emblem { display: none; }
   .areas, .lawyers, .stats { grid-template-columns: 1fr; }
   .section { padding: 64px 0; }
   .scroll-hint { display: none; }
+  .form { padding: 26px 20px; }
+}
+@media (max-width: 480px) {
+  .brand-mark { width: 44px; height: 44px; }
+  .brand-mark svg { width: 37px; height: 37px; }
+  .brand-text strong { font-size: 1rem; }
+  .hero-cta { flex-direction: column; }
+  .hero-cta .btn { width: 100%; }
+  .hero-names { gap: 18px; }
+  .marquee-track { font-size: 0.95rem; }
 }
