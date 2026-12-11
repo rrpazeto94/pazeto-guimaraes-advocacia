@@ -12,26 +12,21 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'><rect width='120' height='120' rx='24' fill='%230d211b'/><path d='M30 102 V52 A30 30 0 0 1 90 52 V102' fill='none' stroke='%23c8a06a' stroke-width='4'/><text x='60' y='90' font-size='40' text-anchor='middle' fill='%23f6f2e9' font-family='Georgia'>GP</text></svg>" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'><rect width='120' height='120' rx='24' fill='%230d211b'/><circle cx='42' cy='60' r='18' fill='none' stroke='%23f6f2e9' stroke-width='7' stroke-linecap='round' pathLength='100' stroke-dasharray='82 18' transform='rotate(33 42 60)'/><path d='M42 60 H56' stroke='%23f6f2e9' stroke-width='7' stroke-linecap='round'/><text x='63' y='69' font-size='24' text-anchor='middle' fill='%23c8a06a' font-family='Georgia' font-style='italic'>&amp;</text><path d='M78 42 V78 M78 42 H85 A8 8 0 0 1 85 58 H78' fill='none' stroke='%23f6f2e9' stroke-width='7' stroke-linecap='round'/></svg>" />
 </head>
 <body>
   <!-- Símbolo da marca: arco duplo + monograma GP entrelaçado + filete com losango -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <defs>
       <symbol id="gp-mark" viewBox="0 0 120 120">
-        <!-- Arco-portal em bronze, com losango no ápice e base dupla -->
-        <path d="M24 108 V56 A36 36 0 0 1 96 56 V108" fill="none" stroke="#c8a06a" stroke-width="2.5" stroke-linecap="round" />
-        <path d="M16 108 H104" fill="none" stroke="#c8a06a" stroke-width="2.5" stroke-linecap="round" />
-        <path d="M22 114 H98" fill="none" stroke="#c8a06a" stroke-width="1" opacity="0.6" />
-        <path d="M60 5 L66.5 12 L60 19 L53.5 12 Z" fill="#c8a06a" />
-        <!-- Monograma GP desenhado à mão (traço único, sem fonte) -->
-        <circle cx="48" cy="68" r="17" fill="none" stroke="#f6f2e9" stroke-width="5.5" stroke-linecap="round" pathLength="100" stroke-dasharray="82 18" transform="rotate(33 48 68)" />
-        <path d="M48 68 H61" fill="none" stroke="#f6f2e9" stroke-width="5.5" stroke-linecap="round" />
-        <path d="M74 52 V86" fill="none" stroke="#f6f2e9" stroke-width="5.5" stroke-linecap="round" />
-        <path d="M74 52 H81 A7.5 7.5 0 0 1 81 67 H74" fill="none" stroke="#f6f2e9" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
-        <!-- Filete com losango sob o monograma -->
-        <path d="M44 98 H76" stroke="#c8a06a" stroke-width="1" />
-        <path d="M60 94.5 L63.5 98 L60 101.5 L56.5 98 Z" fill="#c8a06a" />
+        <!-- Monograma G&P sem moldura: G e P desenhados à mão em traço único,
+             com o "&" em bronze entre eles. As letras usam currentColor:
+             verde no cabeçalho claro, creme no rodapé e no hero escuros. -->
+        <circle cx="42" cy="60" r="18" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" pathLength="100" stroke-dasharray="82 18" transform="rotate(33 42 60)" />
+        <path d="M42 60 H56" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" />
+        <text x="63" y="69" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-style="italic" font-weight="600" font-size="24" fill="#c8a06a">&amp;</text>
+        <path d="M78 42 V78" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" />
+        <path d="M78 42 H85 A8 8 0 0 1 85 58 H78" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
       </symbol>
     </defs>
   </svg>
