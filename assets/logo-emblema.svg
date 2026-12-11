@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
   <!-- Monograma P&G solto, sem moldura — versão para fundos claros -->
-  <path d="M30 42 V78" fill="none" stroke="#0d211b" stroke-width="6" stroke-linecap="round"/>
-  <path d="M30 42 H37 A7.5 7.5 0 0 1 37 57 H30" fill="none" stroke="#0d211b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="72" cy="60" r="17" fill="none" stroke="#0d211b" stroke-width="6" stroke-linecap="round" pathLength="100" stroke-dasharray="82 18" transform="rotate(33 72 60)"/>
-  <path d="M72 60 H85" fill="none" stroke="#0d211b" stroke-width="6" stroke-linecap="round"/>
-  <text x="54" y="69" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="600" font-size="22" fill="#b9905a">&amp;</text>
+  <path d="M28 42 V78" fill="none" stroke="#0d211b" stroke-width="6" stroke-linecap="round"/>
+  <path d="M28 42 H35 A7 7 0 0 1 35 56 H28" fill="none" stroke="#0d211b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="80" cy="60" r="15" fill="none" stroke="#0d211b" stroke-width="6" stroke-linecap="round" pathLength="100" stroke-dasharray="82 18" transform="rotate(33 80 60)"/>
+  <path d="M80 60 H92" fill="none" stroke="#0d211b" stroke-width="6" stroke-linecap="round"/>
+  <text x="54" y="70" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="600" font-size="24" fill="#b9905a">&amp;</text>
 </svg>
