@@ -271,9 +271,12 @@ a { color: inherit; }
 .lawyer-photo {
   position: relative; width: 96px; height: 96px;
   clip-path: polygon(12% 0, 100% 0, 88% 100%, 0 100%);
-  background: rgba(200, 160, 106, 0.14);
+  /* Fundo verde bem escuro e sólido + iniciais em creme: contraste alto,
+     as iniciais não somem no bronze como antes */
+  background: var(--green);
   display: grid; place-items: center;
-  font-family: var(--font-display); font-size: 1.8rem; color: var(--bronze-2);
+  font-family: var(--font-display); font-size: 2rem; font-weight: 600;
+  color: var(--paper);
 }
 .lawyer h3 { font-family: var(--font-display); font-size: 1.6rem; font-weight: 600; }
 .lawyer .oab { color: var(--bronze-2); font-size: 0.88rem; letter-spacing: 0.12em; margin: 4px 0 12px; }
