@@ -18,7 +18,9 @@ Cada seção entra com fade + subida + desfoque ao rolar (`IntersectionObserver`
 O hero tem animação de subida linha a linha, o letreiro de áreas rola em loop e a
 linha do "Como funciona" se preenche conforme a rolagem.
 
-## Configuração pendente
+## Inspiração (pesquisa em 11/12/2026)
+
+Detalhes trazidos dos sites de Mattos Filho, Pinheiro Neto, TozziniFreire, Machado Meyer, Demarest, Veirano, Baker McKenzie, Clifford Chance, Linklaters e White & Case: barra bronze curta acima dos eyebrows (Pinheiro Neto), cards de áreas numerados com seta (Machado Meyer), foto do sócio em quadro angular com filete bronze deslocado (Baker McKenzie — as fotos reais entram nesse mesmo quadro quando chegarem) e botão quadrado de voltar ao topo (Pinheiro Neto). Deliberadamente fora: seção de Insights e faixa de reconhecimentos — precisam de conteúdo real (artigos e prêmios) e não foram inventados.
 
 - **E-mail de contato:** hoje o formulário abre o e-mail para `contato@guimaraespazeto.adv.br`
   (provisório). Trocar em `script.js` (`EMAIL_CONTATO`) e no `index.html` quando houver o oficial.
