@@ -48,24 +48,12 @@ a { color: inherit; }
   width: 50px; height: 50px; border-radius: 14px;
   background: var(--green);
   display: grid; place-items: center;
-  position: relative;
-  box-shadow: inset 0 0 0 1px rgba(200, 160, 106, 0.55);
+  box-shadow: inset 0 0 0 1px rgba(200, 160, 106, 0.4);
+  overflow: hidden;
 }
-.brand-mark::after {
-  content: ""; position: absolute; inset: 5px;
-  border: 1px solid rgba(200, 160, 106, 0.35); border-radius: 10px;
-  pointer-events: none;
-}
-.mark-letters {
-  font-family: var(--font-display); font-weight: 600;
-  font-size: 1.18rem; color: var(--paper); letter-spacing: 0.02em;
-  line-height: 1; transform: translateY(-1px);
-}
-.mark-letters i {
-  font-style: normal; font-size: 0.72em; color: var(--bronze-2);
-  margin: 0 1px; vertical-align: 0.08em;
-}
-.footer .brand-mark { width: 54px; height: 54px; }
+.brand-mark svg { width: 42px; height: 42px; display: block; }
+.footer .brand-mark { width: 56px; height: 56px; }
+.footer .brand-mark svg { width: 47px; height: 47px; }
 
 /* ---------- Header ---------- */
 .header {
@@ -155,6 +143,16 @@ a { color: inherit; }
 .glow-1 { width: 420px; height: 420px; background: #b9905a; top: -120px; right: -60px; opacity: 0.2; }
 .glow-2 { width: 360px; height: 360px; background: #3d7a5e; bottom: -140px; left: -80px; opacity: 0.35; animation-delay: -5s; }
 @keyframes float { from { transform: translateY(0) scale(1); } to { transform: translateY(26px) scale(1.06); } }
+/* Emblema grande da marca como marca d'água no hero */
+.hero-emblem {
+  position: absolute; right: 3%; top: 50%;
+  width: min(400px, 34vw); aspect-ratio: 1;
+  transform: translateY(-50%);
+  opacity: 0.14; pointer-events: none; z-index: 0;
+  animation: emblem-float 9s ease-in-out infinite alternate;
+}
+.hero-emblem svg { width: 100%; height: 100%; display: block; }
+@keyframes emblem-float { from { transform: translateY(-52%); } to { transform: translateY(-46%); } }
 .hero-inner { position: relative; z-index: 1; }
 .eyebrow {
   display: flex; align-items: center; gap: 12px;
@@ -344,6 +342,7 @@ a { color: inherit; }
   .menu-btn { display: flex; }
   .header-actions .btn { display: none; }
   .hero { padding: 148px 0 92px; }
+  .hero-emblem { display: none; }
   .areas, .lawyers, .stats { grid-template-columns: 1fr; }
   .section { padding: 64px 0; }
   .scroll-hint { display: none; }

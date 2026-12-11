@@ -12,15 +12,30 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230d211b'/><rect x='8' y='8' width='84' height='84' rx='16' fill='none' stroke='%23c8a06a' stroke-width='2'/><text x='50' y='64' font-size='38' text-anchor='middle' fill='%23f6f2e9' font-family='Georgia'>G&amp;P</text></svg>" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'><rect width='120' height='120' rx='24' fill='%230d211b'/><path d='M30 102 V52 A30 30 0 0 1 90 52 V102' fill='none' stroke='%23c8a06a' stroke-width='4'/><text x='60' y='90' font-size='40' text-anchor='middle' fill='%23f6f2e9' font-family='Georgia'>GP</text></svg>" />
 </head>
 <body>
+  <!-- Símbolo da marca: arco duplo + monograma GP entrelaçado + filete com losango -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="gp-mark" viewBox="0 0 120 120">
+        <path d="M24 110 V56 A36 36 0 0 1 96 56 V110" fill="none" stroke="#c8a06a" stroke-width="2.5" stroke-linecap="round" />
+        <path d="M31 110 V56 A29 29 0 0 1 89 56 V110" fill="none" stroke="#c8a06a" stroke-width="1" opacity="0.55" />
+        <path d="M16 110 H104" fill="none" stroke="#c8a06a" stroke-width="2.5" stroke-linecap="round" />
+        <path d="M60 5 L66.5 12 L60 19 L53.5 12 Z" fill="#c8a06a" />
+        <text x="45" y="90" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="600" font-size="42" fill="#f6f2e9">G</text>
+        <text x="75" y="90" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="600" font-size="42" fill="#f6f2e9">P</text>
+        <path d="M42 100 H78" stroke="#c8a06a" stroke-width="1" />
+        <path d="M60 96.5 L63.5 100 L60 103.5 L56.5 100 Z" fill="#c8a06a" />
+      </symbol>
+    </defs>
+  </svg>
   <div class="progress" id="progress" aria-hidden="true"></div>
 
   <header class="header" id="header">
     <div class="container header-inner">
       <a class="brand" href="#inicio" aria-label="Guimarães e Pazeto — início">
-        <span class="brand-mark" aria-hidden="true"><span class="mark-letters">G<i>&amp;</i>P</span></span>
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 120 120"><use href="#gp-mark" /></svg></span>
         <span class="brand-text">
           <strong>Guimarães <span>&amp;</span> Pazeto</strong>
           <small>Advocacia Associada</small>
@@ -46,6 +61,7 @@
     <section class="hero" id="inicio">
       <div class="hero-glow glow-1"></div>
       <div class="hero-glow glow-2"></div>
+      <div class="hero-emblem" aria-hidden="true"><svg viewBox="0 0 120 120"><use href="#gp-mark" /></svg></div>
       <div class="container hero-inner">
         <p class="eyebrow reveal"><span class="eyebrow-line"></span> Vitória · Espírito Santo</p>
         <h1 class="hero-title">
@@ -227,7 +243,7 @@
   <footer class="footer">
     <div class="container footer-inner">
       <div>
-        <span class="brand-mark" aria-hidden="true"><span class="mark-letters">G<i>&amp;</i>P</span></span>
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 120 120"><use href="#gp-mark" /></svg></span>
         <p><strong>Guimarães &amp; Pazeto</strong> — Advocacia Associada</p>
         <p class="footer-oab">Vitor Guimarães · OAB/ES 41.252<br />Rafael Pazeto · OAB/ES 28.047</p>
       </div>
