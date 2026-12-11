@@ -58,31 +58,6 @@
   );
   revealEls.forEach(function (el) { io.observe(el); });
 
-  // ---------- Contadores animados ----------
-  var counters = document.querySelectorAll(".count");
-  var cio = new IntersectionObserver(
-    function (entries) {
-      entries.forEach(function (entry) {
-        if (!entry.isIntersecting) return;
-        var el = entry.target;
-        cio.unobserve(el);
-        var target = parseInt(el.getAttribute("data-count"), 10) || 0;
-        var start = null;
-        var dur = 1200;
-        function tick(ts) {
-          if (!start) start = ts;
-          var p = Math.min((ts - start) / dur, 1);
-          var eased = 1 - Math.pow(1 - p, 3);
-          el.textContent = Math.round(target * eased);
-          if (p < 1) requestAnimationFrame(tick);
-        }
-        requestAnimationFrame(tick);
-      });
-    },
-    { threshold: 0.6 }
-  );
-  counters.forEach(function (el) { cio.observe(el); });
-
   // ---------- Linha do "Como funciona" preenche com a rolagem ----------
   var stepsFill = document.getElementById("stepsFill");
   var steps = document.querySelector(".steps");
