@@ -7,7 +7,7 @@ Paleta: verde-floresta profundo + creme + bronze. Logo: monograma P&G solto, sem
 
 ## Estrutura (curta)
 
-- Hero → letreiro de áreas → Atuação (6 cards compactos) → Advogados → Como funciona (faixa de 3 passos) → Contato → rodapé
+- Hero → letreiro de áreas → Atuação (5 cards compactos) → Advogados → Como funciona (faixa de 3 passos) → Contato → rodapé
 - `index.html` — conteúdo
 - `styles.css` — visual (Fraunces + Inter)
 - `script.js` — animações de rolagem, contadores, menu mobile e formulário
