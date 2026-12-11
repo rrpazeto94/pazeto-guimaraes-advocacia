@@ -1,14 +1,16 @@
-# Pazeto & Guimarães — Advocacia Associada
+# Guimarães & Pazeto — Advocacia Associada
 
-Landing page do escritório de **Rafael Pazeto (OAB/ES 28.047)** e **Vitor Guimarães (OAB/ES 41.252)**.
+Landing page do escritório de **Vitor Guimarães (OAB/ES 41.252)** e **Rafael Pazeto (OAB/ES 28.047)**.
 
 Site estático (HTML + CSS + JS, sem build), hospedado na Vercel.
+Paleta: verde-floresta profundo + creme + bronze. Logo: monograma G&P em selo verde com filete duplo bronze.
 
-## Estrutura
+## Estrutura (curta)
 
-- `index.html` — conteúdo: hero, áreas de atuação, advogados, como funciona, diferenciais, FAQ e contato
-- `styles.css` — visual (azul-marinho + dourado, Fraunces + Inter)
-- `script.js` — animações de rolagem, contadores, expansão das áreas, menu mobile e formulário
+- Hero → letreiro de áreas → Atuação (6 cards compactos) → Advogados → Como funciona (faixa de 3 passos) → Contato → rodapé
+- `index.html` — conteúdo
+- `styles.css` — visual (Fraunces + Inter)
+- `script.js` — animações de rolagem, contadores, menu mobile e formulário
 
 ## Animações
 
@@ -18,7 +20,7 @@ linha do "Como funciona" se preenche conforme a rolagem.
 
 ## Configuração pendente
 
-- **E-mail de contato:** hoje o formulário abre o e-mail para `contato@pazetoguimaraes.adv.br`
+- **E-mail de contato:** hoje o formulário abre o e-mail para `contato@guimaraespazeto.adv.br`
   (provisório). Trocar em `script.js` (`EMAIL_CONTATO`) e no `index.html` quando houver o oficial.
 - **WhatsApp:** adicionar o número no `index.html` (seção de contato) quando definido.
 - **Fotos:** os cartões dos advogados usam monograma (RP / VG). Para usar foto real,

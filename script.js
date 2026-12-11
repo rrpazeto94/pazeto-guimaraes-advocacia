@@ -1,9 +1,9 @@
-// Pazeto & Guimarães — interações e animações de rolagem
+// Guimarães & Pazeto — interações e animações de rolagem
 (function () {
   "use strict";
 
   // E-mail de contato do escritório (trocar quando houver o oficial)
-  var EMAIL_CONTATO = "contato@pazetoguimaraes.adv.br";
+  var EMAIL_CONTATO = "contato@guimaraespazeto.adv.br";
 
   // ---------- Header + barra de progresso ----------
   var header = document.getElementById("header");
@@ -79,16 +79,6 @@
     { threshold: 0.6 }
   );
   counters.forEach(function (el) { cio.observe(el); });
-
-  // ---------- Áreas: expandir detalhes ----------
-  document.querySelectorAll(".area-toggle").forEach(function (btn) {
-    btn.addEventListener("click", function () {
-      var card = btn.closest(".area");
-      var open = card.classList.toggle("open");
-      btn.setAttribute("aria-expanded", String(open));
-      btn.firstChild.textContent = open ? "Fechar detalhes " : "Ver detalhes ";
-    });
-  });
 
   // ---------- Linha do "Como funciona" preenche com a rolagem ----------
   var stepsFill = document.getElementById("stepsFill");
