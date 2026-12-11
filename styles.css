@@ -244,6 +244,7 @@ a { color: inherit; }
 .area-num { font-family: var(--font-display); color: var(--bronze); font-size: 0.95rem; letter-spacing: 0.1em; }
 .area h3 { font-family: var(--font-display); font-size: 1.4rem; font-weight: 600; margin: 10px 0 6px; }
 .area p { color: var(--muted); font-size: 0.95rem; }
+.area-lawyer { font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--bronze); margin: 14px 0 10px; }
 .area-link {
   display: inline-flex; align-items: center; gap: 8px; margin-top: 16px;
   font-size: 0.88rem; font-weight: 600; color: var(--bronze-deep); text-decoration: none;
