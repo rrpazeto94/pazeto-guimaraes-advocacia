@@ -1,9 +1,9 @@
-// Guimarães & Pazeto — interações e animações de rolagem
+// Pazeto & Guimarães — interações e animações de rolagem
 (function () {
   "use strict";
 
   // E-mail de contato do escritório (trocar quando houver o oficial)
-  var EMAIL_CONTATO = "contato@guimaraespazeto.adv.br";
+  var EMAIL_CONTATO = "contato@pazetoguimaraes.adv.br";
 
   // ---------- Barra de progresso + voltar ao topo ----------
   var progress = document.getElementById("progress");
